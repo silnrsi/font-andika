@@ -32,7 +32,6 @@
   <string>3436</string>
   <key>com.schriftgestaltung.customParameter.GSFont.DisplayStrings</key>
   <array>
-    <string>lo/CombLtnSmD o/Space/CombNumSgn o/CombSharp o/CombFlat o/CombZigZagAbv óo/CombDblArchBlw o/CombDblArchAbv o/CombSeagullBlw o/CombSeagullAbv</string>
     <string>/LtnCapAStrk</string>
     <string>Ø/LtnSmAStrk.SngStory/LtnCapAStrk/LtnCapCStrk/LtnCapEStrk</string>
   </array>
