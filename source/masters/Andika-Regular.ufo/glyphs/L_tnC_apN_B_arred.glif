@@ -1,17 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="LtnCapNBarred" format="2">
-  <advance width="1500"/>
+  <advance width="1645"/>
   <unicode hex="1DF4D"/>
-  <anchor x="1230" y="0" name="H"/>
-  <anchor x="737" y="-100" name="L"/>
-  <anchor x="737" y="1530" name="U"/>
+  <anchor x="822" y="-100" name="L"/>
+  <anchor x="822" y="1530" name="U"/>
   <outline>
-    <component base="LtnCapN"/>
+    <component base="LtnCapN" xOffset="85"/>
+    <contour>
+      <point x="30" y="780" type="line"/>
+      <point x="30" y="625" type="line"/>
+      <point x="1615" y="625" type="line"/>
+      <point x="1615" y="780" type="line"/>
+    </contour>
   </outline>
   <lib>
     <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
       <key>public.markColor</key>
-      <string>0.99,0.62,0.11,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

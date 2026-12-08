@@ -1,16 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="LtnSmWBarred" format="2">
-  <advance width="1550"/>
+  <advance width="1543"/>
   <unicode hex="1DF3F"/>
-  <anchor x="775" y="-100" name="L"/>
-  <anchor x="775" y="1100" name="U"/>
+  <anchor x="771" y="-100" name="L"/>
+  <anchor x="771" y="1100" name="U"/>
   <outline>
-    <component base="LtnSmW"/>
+    <component base="LtnSmW" xOffset="-4"/>
+    <contour>
+      <point x="10" y="475" type="line"/>
+      <point x="1533" y="475" type="line"/>
+      <point x="1533" y="620" type="line"/>
+      <point x="10" y="620" type="line"/>
+    </contour>
   </outline>
   <lib>
     <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
       <key>public.markColor</key>
-      <string>0.99,0.62,0.11,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

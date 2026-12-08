@@ -32,7 +32,9 @@
   <string>3436</string>
   <key>com.schriftgestaltung.customParameter.GSFont.DisplayStrings</key>
   <array>
-    <string>/LtnSmG.BarBowl.SngBowl/LtnSmTurnedHBarred</string>
+    <string>/LtnSmABarred/LtnSmBarredAlpha/LtnSmABarred.SngStory/LtnSmBBarredStem.BarBowl/LtnSmOpnOBarred/LtnSmOpnOBarred.TopSerif/LtnSmOpnEBarred/LtnSmCapEBarred/LtnSmHBarred/LtnSmHHookBarred/LtnSmTurnedHBarred/LtnSmKBarred/LtnSmMBarred/LtnSmNBarred</string>
+    <string>/LtnCapABarred/LtnCapKBarred/LtnCapMBarred/LtnCapNBarred/LtnCapRBarredStem/LtnCapVBarred</string>
+    <string>/LtnSmOpnOBarred/LtnSmDBarredStem.BarBowl/LtnSmGBarredPalHook/LtnSmMBarred/LtnSmMHookBarred/LtnSmEngBarred/LtnSmTurnedRBarred/LtnSmVBarred/LtnSmWBarred/LtnSmClosedOmegaBarred/LtnSmChiBarred</string>
   </array>
   <key>com.schriftgestaltung.customParameter.GSFont.disablesAutomaticAlignment</key>
   <true/>

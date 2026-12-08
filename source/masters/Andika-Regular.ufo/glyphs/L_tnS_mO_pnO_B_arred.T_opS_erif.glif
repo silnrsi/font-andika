@@ -1,18 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="LtnSmOpnOBarred.TopSerif" format="2">
-  <advance width="995"/>
-  <anchor x="478" y="0" name="H"/>
-  <anchor x="460" y="-100" name="L"/>
-  <anchor x="690" y="0" name="O"/>
-  <anchor x="994" y="1000" name="R"/>
-  <anchor x="460" y="1100" name="U"/>
+  <advance width="1088"/>
+  <anchor x="470" y="-100" name="L"/>
+  <anchor x="470" y="1100" name="U"/>
   <outline>
-    <component base="LtnSmOpnO.TopSerif"/>
+    <component base="LtnSmOpnO.TopSerif" xOffset="10"/>
+    <contour>
+      <point x="50" y="475" type="line"/>
+      <point x="1048" y="475" type="line"/>
+      <point x="1048" y="620" type="line"/>
+      <point x="50" y="620" type="line"/>
+    </contour>
   </outline>
   <lib>
     <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
       <key>public.markColor</key>
-      <string>0.99,0.62,0.11,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>
