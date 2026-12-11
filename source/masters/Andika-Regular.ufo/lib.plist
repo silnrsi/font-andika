@@ -36,6 +36,7 @@
     <string>/LtnCapABarred/LtnCapKBarred/LtnCapMBarred/LtnCapNBarred/LtnCapRBarredStem/LtnCapVBarred</string>
     <string>/LtnSmOpnOBarred/LtnSmDBarredStem.BarBowl/LtnSmGBarredPalHook/LtnSmMBarred/LtnSmMHookBarred/LtnSmEngBarred/LtnSmTurnedRBarred/LtnSmVBarred/LtnSmWBarred/LtnSmClosedOmegaBarred/LtnSmChiBarred</string>
     <string>oc%co/CareOf</string>
+    <string>.i/Bullet ·/DotAbv/BulletOperator/DotOperator</string>
   </array>
   <key>com.schriftgestaltung.customParameter.GSFont.disablesAutomaticAlignment</key>
   <true/>
