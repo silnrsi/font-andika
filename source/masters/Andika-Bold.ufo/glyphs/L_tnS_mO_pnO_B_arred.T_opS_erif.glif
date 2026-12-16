@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="LtnSmOpnOBarred.TopSerif" format="2">
-  <advance width="1150"/>
-  <anchor x="480" y="-100" name="L"/>
-  <anchor x="480" y="1100" name="U"/>
+  <advance width="1172"/>
+  <anchor x="502" y="-100" name="L"/>
+  <anchor x="502" y="1100" name="U"/>
   <outline>
-    <component base="LtnSmOpnO.TopSerif" xOffset="20"/>
+    <component base="LtnSmOpnO.TopSerif" xOffset="42"/>
     <contour>
       <point x="50" y="440" type="line"/>
-      <point x="1110" y="440" type="line"/>
-      <point x="1110" y="635" type="line"/>
+      <point x="1132" y="440" type="line"/>
+      <point x="1132" y="635" type="line"/>
       <point x="50" y="635" type="line"/>
     </contour>
   </outline>

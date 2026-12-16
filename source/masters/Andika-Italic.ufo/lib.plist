@@ -35,8 +35,8 @@
   <key>com.schriftgestaltung.customParameter.GSFont.DisplayStrings</key>
   <array>
     <string>lo/CombLtnSmD o/CombNumSgn o/CombSharp o/CombFlat o/CombZigZagAbv óo/CombDblArchBlw o/CombDblArchAbv o/CombSeagullBlw o/CombSeagullAbv</string>
-    <string>/LtnSmABarred</string>
-    <string>c%oc/CareOf</string>
+    <string>.i/Bullet/BulletOperator/DotOperator</string>
+    <string>/LtnSmBarredAlpha/LtnSmABarred.SngStory/LtnCapABarred/LtnSmBBarredStem.BarBowl/LtnSmBBarredStem/LtnCapBBarredLowStem/ModCapBarredB/LtnSmCapBarredB/LtnSmOpnOBarred/LtnSmOpnOBarred.TopSerif/LtnSmDBarredStem/LtnSmDBarredStem.BarBowl/LtnSmOpnEBarred/LtnSmCapE/LtnSmCapEBarred/LtnSmGBarredPalHook/LtnSmHBarred/LtnSmHHookBarred/LtnSmTurnedHBarred/LtnSmKBarred/LtnCapKBarred/LtnSmDblBarredL/LtnCapDblBarredL/LtnSmMBarred/LtnSmMHookBarred/LtnCapMBarred/LtnSmNBarred/LtnSmEngBarred/LtnCapNBarred/LtnSmBarredO/CySmBarredO/LtnSupSmBarredO/ModCySmBarredO/CySmBarredODiaer/CyCapBarredO/CyCapBarredODiaer/LtnSmTurnedRBarred/LtnCapRBarredStem/LtnSmVBarred/LtnCapVBarred/LtnSmWBarred/LtnSmClosedOmegaBarred/LtnSmChiBarred</string>
   </array>
   <key>com.schriftgestaltung.customParameter.GSFont.disablesAutomaticAlignment</key>
   <true/>

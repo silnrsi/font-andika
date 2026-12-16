@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="LtnSmCapEBarred" format="2">
-  <advance width="1032"/>
+  <advance width="1164"/>
   <unicode hex="1DF43"/>
-  <anchor x="592" y="-100" name="L"/>
-  <anchor x="592" y="1100" name="U"/>
+  <anchor x="602" y="-100" name="L"/>
+  <anchor x="602" y="1100" name="U"/>
   <outline>
-    <component base="LtnSmCapE" xOffset="42"/>
+    <component base="LtnSmCapE" xOffset="52"/>
     <contour>
-      <point x="40" y="434" type="line"/>
-      <point x="989" y="434" type="line"/>
-      <point x="989" y="629" type="line"/>
-      <point x="40" y="629" type="line"/>
+      <point x="50" y="434" type="line"/>
+      <point x="1124" y="434" type="line"/>
+      <point x="1124" y="629" type="line"/>
+      <point x="50" y="629" type="line"/>
     </contour>
   </outline>
   <lib>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="LtnSmCapEBarred" format="2">
-  <advance width="993"/>
+  <advance width="1074"/>
   <unicode hex="1DF43"/>
   <anchor x="600" y="-100" name="L"/>
   <anchor x="600" y="1100" name="U"/>
@@ -8,8 +8,8 @@
     <component base="LtnSmCapE" xOffset="48"/>
     <contour>
       <point x="50" y="464" type="line"/>
-      <point x="953" y="464" type="line"/>
-      <point x="953" y="609" type="line"/>
+      <point x="1034" y="464" type="line"/>
+      <point x="1034" y="609" type="line"/>
       <point x="50" y="609" type="line"/>
     </contour>
   </outline>

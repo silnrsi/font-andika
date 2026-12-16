@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="LtnSmABarred.SngStory" format="2">
-  <advance width="1251"/>
+  <advance width="1312"/>
   <unicode hex="1DF41"/>
-  <anchor x="540" y="0" name="H"/>
-  <anchor x="565" y="-100" name="L"/>
-  <anchor x="1165" y="0" name="O"/>
-  <anchor x="1440" y="1000" name="R"/>
-  <anchor x="865" y="1100" name="U"/>
+  <anchor x="606" y="-100" name="L"/>
+  <anchor x="906" y="1100" name="U"/>
   <outline>
-    <component base="LtnSmAlpha"/>
+    <component base="LtnSmAlpha" xOffset="41"/>
+    <contour>
+      <point x="49" y="446" type="line"/>
+      <point x="1359" y="446" type="line"/>
+      <point x="1407" y="649" type="line"/>
+      <point x="97" y="649" type="line"/>
+    </contour>
   </outline>
   <lib>
     <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
       <key>public.markColor</key>
-      <string>0.99,0.62,0.11,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

@@ -1,17 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="LtnSmClosedOmegaBarred" format="2">
-  <advance width="1560"/>
+  <advance width="1696"/>
   <unicode hex="1DF53"/>
-  <anchor x="705" y="-100" name="L"/>
-  <anchor x="1740" y="1000" name="R"/>
-  <anchor x="980" y="1100" name="U"/>
+  <anchor x="771" y="-100" name="L"/>
+  <anchor x="1046" y="1100" name="U"/>
   <outline>
-    <component base="LtnSmClosedOmega"/>
+    <component base="LtnSmClosedOmega" xOffset="66"/>
+    <contour>
+      <point x="49" y="446" type="line"/>
+      <point x="1752" y="446" type="line"/>
+      <point x="1799" y="644" type="line"/>
+      <point x="96" y="644" type="line"/>
+    </contour>
   </outline>
   <lib>
     <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
       <key>public.markColor</key>
-      <string>0.99,0.62,0.11,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

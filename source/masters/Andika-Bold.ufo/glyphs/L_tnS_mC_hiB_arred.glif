@@ -7,10 +7,10 @@
   <outline>
     <component base="LtnSmChi" xOffset="-5"/>
     <contour>
-      <point x="35" y="435" type="line"/>
-      <point x="1288" y="435" type="line"/>
-      <point x="1288" y="620" type="line"/>
-      <point x="35" y="620" type="line"/>
+      <point x="35" y="219" type="line"/>
+      <point x="1288" y="219" type="line"/>
+      <point x="1288" y="404" type="line"/>
+      <point x="35" y="404" type="line"/>
     </contour>
   </outline>
   <lib>

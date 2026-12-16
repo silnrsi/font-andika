@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="LtnSmHHookBarred" format="2">
-  <advance width="1290"/>
+  <advance width="1265"/>
   <unicode hex="1DF47"/>
-  <anchor x="660" y="-100" name="L"/>
-  <anchor x="660" y="1635" name="U"/>
+  <anchor x="640" y="-100" name="L"/>
+  <anchor x="640" y="1635" name="U"/>
   <outline>
-    <component base="LtnSmHHook" xOffset="60"/>
+    <component base="LtnSmHHook" xOffset="40"/>
     <contour>
-      <point x="50" y="466" type="line"/>
-      <point x="1255" y="466" type="line"/>
-      <point x="1255" y="611" type="line"/>
-      <point x="50" y="611" type="line"/>
+      <point x="30" y="466" type="line"/>
+      <point x="1235" y="466" type="line"/>
+      <point x="1235" y="611" type="line"/>
+      <point x="30" y="611" type="line"/>
     </contour>
   </outline>
   <lib>

@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="LtnSmOpnEBarred" format="2">
-  <advance width="1027"/>
+  <advance width="1057"/>
   <unicode hex="1DF44"/>
-  <anchor x="536" y="-100" name="L"/>
-  <anchor x="536" y="1100" name="U"/>
+  <anchor x="566" y="-100" name="L"/>
+  <anchor x="566" y="1100" name="U"/>
   <outline>
-    <component base="LtnSmOpnE" xOffset="11"/>
+    <component base="LtnSmOpnE" xOffset="41"/>
     <contour>
-      <point x="40" y="464" type="line"/>
-      <point x="997" y="464" type="line"/>
-      <point x="997" y="609" type="line"/>
-      <point x="40" y="609" type="line"/>
+      <point x="50" y="464" type="line"/>
+      <point x="1027" y="464" type="line"/>
+      <point x="1027" y="609" type="line"/>
+      <point x="50" y="609" type="line"/>
     </contour>
   </outline>
   <lib>

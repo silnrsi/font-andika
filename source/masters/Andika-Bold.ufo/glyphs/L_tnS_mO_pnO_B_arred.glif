@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="LtnSmOpnOBarred" format="2">
-  <advance width="1152"/>
+  <advance width="1172"/>
   <unicode hex="1DF42"/>
-  <anchor x="492" y="-100" name="L"/>
-  <anchor x="492" y="1100" name="U"/>
+  <anchor x="512" y="-100" name="L"/>
+  <anchor x="512" y="1100" name="U"/>
   <outline>
-    <component base="LtnSmOpnO" xOffset="22"/>
+    <component base="LtnSmOpnO" xOffset="42"/>
     <contour>
       <point x="50" y="440" type="line"/>
-      <point x="1112" y="440" type="line"/>
-      <point x="1112" y="635" type="line"/>
+      <point x="1132" y="440" type="line"/>
+      <point x="1132" y="635" type="line"/>
       <point x="50" y="635" type="line"/>
     </contour>
   </outline>

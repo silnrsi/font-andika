@@ -1,16 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="LtnSmGBarredPalHook" format="2">
-  <advance width="1605"/>
+  <advance width="1640"/>
   <unicode hex="1DF45"/>
-  <anchor x="395" y="-500" name="L"/>
-  <anchor x="825" y="1100" name="U"/>
+  <anchor x="430" y="-500" name="L"/>
+  <anchor x="860" y="1100" name="U"/>
   <outline>
-    <component base="LtnSmGPalHook.SngBowl"/>
+    <component base="LtnSmGPalHook.SngBowl" xOffset="35"/>
+    <contour>
+      <point x="49" y="446" type="line"/>
+      <point x="1369" y="446" type="line"/>
+      <point x="1417" y="649" type="line"/>
+      <point x="97" y="649" type="line"/>
+    </contour>
   </outline>
   <lib>
     <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
       <key>public.markColor</key>
-      <string>0.99,0.62,0.11,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>

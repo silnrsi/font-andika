@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="LtnSmMBarred" format="2">
-  <advance width="1820"/>
+  <advance width="1810"/>
   <unicode hex="1DF4B"/>
   <anchor x="910" y="-100" name="L"/>
   <anchor x="910" y="1100" name="U"/>

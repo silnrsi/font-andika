@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="LtnSmClosedOmegaBarred" format="2">
-  <advance width="1610"/>
+  <advance width="1590"/>
   <unicode hex="1DF53"/>
-  <anchor x="804" y="-100" name="L"/>
-  <anchor x="804" y="1100" name="U"/>
+  <anchor x="794" y="-100" name="L"/>
+  <anchor x="794" y="1100" name="U"/>
   <outline>
-    <component base="LtnSmClosedOmega" xOffset="54"/>
+    <component base="LtnSmClosedOmega" xOffset="44"/>
     <contour>
-      <point x="40" y="475" type="line"/>
-      <point x="1570" y="475" type="line"/>
-      <point x="1570" y="620" type="line"/>
-      <point x="40" y="620" type="line"/>
+      <point x="30" y="475" type="line"/>
+      <point x="1560" y="475" type="line"/>
+      <point x="1560" y="620" type="line"/>
+      <point x="30" y="620" type="line"/>
     </contour>
   </outline>
   <lib>

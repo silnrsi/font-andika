@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="LtnCapMBarred" format="2">
-  <advance width="1911"/>
+  <advance width="1921"/>
   <unicode hex="1DF4A"/>
-  <anchor x="956" y="-100" name="L"/>
-  <anchor x="956" y="1530" name="U"/>
+  <anchor x="946" y="-100" name="L"/>
+  <anchor x="946" y="1530" name="U"/>
   <outline>
-    <component base="LtnCapM" xOffset="41"/>
+    <component base="LtnCapM" xOffset="31"/>
     <contour>
-      <point x="30" y="800" type="line"/>
-      <point x="30" y="585" type="line"/>
-      <point x="1881" y="585" type="line"/>
-      <point x="1881" y="800" type="line"/>
+      <point x="20" y="830" type="line"/>
+      <point x="20" y="630" type="line"/>
+      <point x="1871" y="630" type="line"/>
+      <point x="1871" y="830" type="line"/>
     </contour>
   </outline>
   <lib>

@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="LtnSmChiBarred" format="2">
-  <advance width="1179"/>
+  <advance width="1189"/>
   <unicode hex="1DF54"/>
   <anchor x="560" y="-500" name="L"/>
   <anchor x="560" y="1100" name="U"/>
   <outline>
     <component base="LtnSmChi" xOffset="-15"/>
     <contour>
-      <point x="25" y="475" type="line"/>
-      <point x="1179" y="475" type="line"/>
-      <point x="1179" y="620" type="line"/>
-      <point x="25" y="620" type="line"/>
+      <point x="25" y="246" type="line"/>
+      <point x="1179" y="246" type="line"/>
+      <point x="1179" y="391" type="line"/>
+      <point x="25" y="391" type="line"/>
     </contour>
   </outline>
   <lib>
