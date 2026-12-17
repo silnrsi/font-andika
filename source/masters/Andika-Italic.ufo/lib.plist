@@ -36,7 +36,11 @@
   <array>
     <string>lo/CombLtnSmD o/CombNumSgn o/CombSharp o/CombFlat o/CombZigZagAbv óo/CombDblArchBlw o/CombDblArchAbv o/CombSeagullBlw o/CombSeagullAbv</string>
     <string>.i/Bullet/BulletOperator/DotOperator</string>
-    <string>/LtnSmBarredAlpha/LtnSmABarred.SngStory/LtnCapABarred/LtnSmBBarredStem.BarBowl/LtnSmBBarredStem/LtnCapBBarredLowStem/ModCapBarredB/LtnSmCapBarredB/LtnSmOpnOBarred/LtnSmOpnOBarred.TopSerif/LtnSmDBarredStem/LtnSmDBarredStem.BarBowl/LtnSmOpnEBarred/LtnSmCapE/LtnSmCapEBarred/LtnSmGBarredPalHook/LtnSmHBarred/LtnSmHHookBarred/LtnSmTurnedHBarred/LtnSmKBarred/LtnCapKBarred/LtnSmDblBarredL/LtnCapDblBarredL/LtnSmMBarred/LtnSmMHookBarred/LtnCapMBarred/LtnSmNBarred/LtnSmEngBarred/LtnCapNBarred/LtnSmBarredO/CySmBarredO/LtnSupSmBarredO/ModCySmBarredO/CySmBarredODiaer/CyCapBarredO/CyCapBarredODiaer/LtnSmTurnedRBarred/LtnCapRBarredStem/LtnSmVBarred/LtnCapVBarred/LtnSmWBarred/LtnSmClosedOmegaBarred/LtnSmChiBarred</string>
+    <string>oo/LtnSmABarred o/LtnSmBarredAlpha o/LtnSmABarred.SngStory o/LtnSmBBarredStem.BarBowl o/LtnSmOpnOBarred o/LtnSmOpnOBarred.TopSerif o/LtnSmOpnEBarred o/LtnSmCapEBarred oo
+oo/LtnSmHBarred o/LtnSmHHookBarred o/LtnSmTurnedHBarred o/LtnSmKBarred o/LtnSmMBarred o/LtnSmNBarred oo
+oo/LtnSmOpnOBarred o/LtnSmDBarredStem.BarBowl o/LtnSmGBarredPalHook o/LtnSmMBarred o/LtnSmMHookBarred o/LtnSmEngBarred oo
+oo/LtnSmTurnedRBarred o/LtnSmVBarred o/LtnSmWBarred o/LtnSmClosedOmegaBarred o/LtnSmChiBarred oo
+HH/LtnCapABarred H/LtnCapKBarred H/LtnCapMBarred H/LtnCapNBarred H/LtnCapRBarredStem HAH/LtnCapVBarred H/Space</string>
   </array>
   <key>com.schriftgestaltung.customParameter.GSFont.disablesAutomaticAlignment</key>
   <true/>
