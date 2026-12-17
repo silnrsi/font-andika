@@ -32,9 +32,11 @@
   <string>3436</string>
   <key>com.schriftgestaltung.customParameter.GSFont.DisplayStrings</key>
   <array>
-    <string>/LtnSmABarred/LtnSmBarredAlpha/LtnSmABarred.SngStory/LtnSmBBarredStem.BarBowl/LtnSmOpnOBarred/LtnSmOpnOBarred.TopSerif/LtnSmOpnEBarred/LtnSmCapEBarred/LtnSmHBarred/LtnSmHHookBarred/LtnSmTurnedHBarred/LtnSmKBarred/LtnSmMBarred/LtnSmNBarred</string>
-    <string>/LtnCapABarred/LtnCapKBarred/LtnCapMBarred/LtnCapNBarred/LtnCapRBarredStem HA/LtnCapVBarred</string>
-    <string>/LtnSmOpnOBarred/LtnSmDBarredStem.BarBowl/LtnSmGBarredPalHook/LtnSmMBarred/LtnSmMHookBarred/LtnSmEngBarred/LtnSmTurnedRBarred/LtnSmVBarred/LtnSmWBarred/LtnSmClosedOmegaBarred/LtnSmChiBarred</string>
+    <string>oo/LtnSmABarred o/LtnSmBarredAlpha o/LtnSmABarred.SngStory o/LtnSmBBarredStem.BarBowl o/LtnSmOpnOBarred o/LtnSmOpnOBarred.TopSerif o/LtnSmOpnEBarred o/LtnSmCapEBarred oo
+oo/LtnSmHBarred o/LtnSmHHookBarred o/LtnSmTurnedHBarred o/LtnSmKBarred o/LtnSmMBarred o/LtnSmNBarred oo
+oo/LtnSmOpnOBarred o/LtnSmDBarredStem.BarBowl o/LtnSmGBarredPalHook o/LtnSmMBarred o/LtnSmMHookBarred o/LtnSmEngBarred oo
+oo/LtnSmTurnedRBarred o/LtnSmVBarred o/LtnSmWBarred o/LtnSmClosedOmega/LtnSmClosedOmegaBarred o/LtnSmChi/LtnSmChiBarred oo
+H/LtnCapABarred H/LtnCapKBarred H/LtnCapMBarred H/LtnCapNBarred H/LtnCapRBarredStem HAH/LtnCapVBarred H</string>
     <string>.i/Bullet ·/DotAbv/BulletOperator/DotOperator</string>
   </array>
   <key>com.schriftgestaltung.customParameter.GSFont.disablesAutomaticAlignment</key>
